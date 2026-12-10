@@ -37,15 +37,16 @@ Exits: With nothing selected, the side panel lists every known-space system on t
 Editing: Drag systems to arrange them. Shift-drag from one system to another to connect them. Ctrl+Z undoes the last change.
 
 
-What ESI cannot tell you:
 ESI does not expose a wormhole's remaining lifetime or mass, or which signature you jumped through. The countdown is always "no later than", and mass is always what you last set.
-
-Logging in, and what the mapper can see:
 The mapper logs in through its own EVE application, "Astreon Wormhole Mapper". When you click + Character, the EVE login page asks you to allow three permissions:
 
+
 esi-location.read_location.v1: which system you are in
+
 esi-location.read_online.v1: whether you are online
+
 esi-location.read_ship_type.v1: which ship you are flying
+
 
 That is all it can read. It cannot see your wallet, assets, mail or anything else, and it cannot act in game. The login is sent back only to http://localhost:8765 on your own PC. Your login tokens are stored only in the userdata folder.
 
